@@ -1,0 +1,380 @@
+{
+ "exceptions": [
+  {
+   "iso": "2026-12-28",
+   "v": "gricel",
+   "s": "18:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-28",
+   "v": "marabu",
+   "s": "22:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-28",
+   "v": "beso",
+   "s": "22:15",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-28",
+   "v": "rp",
+   "s": "22:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-28",
+   "v": "malcolm",
+   "s": "20:30",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-28",
+   "v": "glorieta",
+   "s": "20:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-28",
+   "v": "beso",
+   "s": "15:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-29",
+   "v": "beso",
+   "s": "21:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-29",
+   "v": "marabu",
+   "s": "22:30",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-29",
+   "v": "callao",
+   "s": "22:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-29",
+   "v": "sarmiento",
+   "s": "20:30",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-30",
+   "v": "beso",
+   "s": "14:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-30",
+   "v": "zorzal",
+   "s": "21:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-30",
+   "v": "humberto",
+   "s": "18:15",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-30",
+   "v": "viruta",
+   "s": "23:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-30",
+   "v": "maipu444",
+   "s": "22:00",
+   "status": "unlisted",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "v": "beso",
+   "s": "15:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "v": "beso",
+   "s": "20:30",
+   "status": "cancelled",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "v": "marabu",
+   "s": "21:00",
+   "status": "cancelled",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "v": "peru",
+   "s": "22:30",
+   "status": "cancelled",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "v": "rp",
+   "s": "15:00",
+   "status": "unlisted",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "v": "zorzal",
+   "s": "20:00",
+   "status": "unlisted",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "v": "gricel",
+   "s": "21:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "v": "beso",
+   "s": "22:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "v": "humberto",
+   "s": "19:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "v": "viruta",
+   "s": "23:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "v": "emt",
+   "s": "18:30",
+   "status": "cancelled",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "v": "marabu",
+   "s": "22:30",
+   "status": "unlisted",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "gricel",
+   "s": "15:30",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "beso",
+   "s": "15:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "canning",
+   "s": "18:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "beso",
+   "s": "21:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "marabu",
+   "s": "22:30",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "glorieta",
+   "s": "18:30",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "rp",
+   "s": "15:00",
+   "status": "cancelled",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "mariposita",
+   "s": "16:00",
+   "status": "cancelled",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-02",
+   "v": "viruta",
+   "s": "23:30",
+   "status": "unlisted",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-03",
+   "v": "marabu",
+   "s": "21:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-03",
+   "v": "gricel",
+   "s": "20:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-03",
+   "v": "malcolm",
+   "s": "20:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-03",
+   "v": "rp",
+   "s": "21:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-03",
+   "v": "glorieta",
+   "s": "19:00",
+   "status": "confirmed",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  }
+ ],
+ "extra": [
+  {
+   "iso": "2026-12-31",
+   "n": "Milonga de Buenos Aires – Fin de Año",
+   "v": "canning",
+   "s": "21:00",
+   "e": "04:00",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "n": "Tango Camargo – Fiestas",
+   "v": "beso",
+   "s": "22:00",
+   "e": "04:00",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2026-12-31",
+   "n": "Milonga de Fin de Año",
+   "v": "zorzal",
+   "s": "23:59",
+   "e": "08:00",
+   "ars": 14000,
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  },
+  {
+   "iso": "2027-01-01",
+   "n": "Vení Raquel Milonga",
+   "v": "marabu",
+   "s": "22:00",
+   "e": "04:00",
+   "k": "20:30",
+   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
+   "checked": "2026-12-28"
+  }
+ ]
+}

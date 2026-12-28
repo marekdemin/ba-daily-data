@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "s": {
+    "en": "Gusts may top 90 km/h; the city itself is not named among the alert areas.",
+    "es": "Las ráfagas pueden pasar los 90 km/h; la Ciudad no figura entre las zonas alcanzadas.",
+    "sk": "V nárazoch môže prekročiť 90 km/h; samotné mesto sa medzi oblasťami s výstrahou neuvádza."
+   },
+   "src": "La Nación",
+   "t": {
+    "en": "Yellow wind alert for Buenos Aires Province",
+    "es": "Alerta amarilla por viento en la provincia",
+    "sk": "Výstraha pred vetrom v provincii Buenos Aires"
+   },
+   "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-vientos-fuertes-para-este-lunes-28-de-diciembre-las-provincias-nid28122026/"
+  },
+  {
+   "s": {
+    "en": "The estimate is 3.2–3.8%; a subte ride with a registered SUBE would cost about 2,034 pesos.",
+    "es": "Se estima entre 3,2% y 3,8%; con SUBE registrada, el subte te costaría unos $2.034.",
+    "sk": "Odhad je 3,2 až 3,8 %; metro s registrovanou kartou SUBE by stálo asi 2 034 pesos."
+   },
+   "src": "La Nación",
+   "t": {
+    "en": "Subte and bus fares to rise in January",
+    "es": "Suben el subte y los colectivos en enero",
+    "sk": "Metro a autobusy v januári zdražejú"
+   },
+   "u": "https://www.lanacion.com.ar/sociedad/aumentan-los-colectivos-y-el-subte-en-el-amba-cuanto-costara-viajar-desde-enero-de-2027-nid17122026/"
+  },
+  {
+   "s": {
+    "en": "These are selling rates published early Monday; buying rates are 1,605 and 1,685 pesos.",
+    "es": "Son valores de venta publicados el lunes temprano; si vendés, te pagan $1.605 y $1.685.",
+    "sk": "Ide o predajné kurzy zverejnené v pondelok ráno; výkup je 1 605 a 1 685 pesos."
+   },
+   "src": "Ámbito",
+   "t": {
+    "en": "Dollar: official 1,655, blue 1,705 pesos",
+    "es": "Dólar: oficial a $1.655 y blue a $1.705",
+    "sk": "Dolár: oficiálne 1 655, blue 1 705 pesos"
+   },
+   "u": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-28-diciembre-n6360095"
+  },
+  {
+   "s": {
+    "en": "A side wall of a historic school came down on Christmas Eve.",
+    "es": "En Nochebuena se cayó una pared lateral de una escuela histórica.",
+    "sk": "Na Štedrý večer sa zrútila bočná stena historickej školy."
+   },
+   "src": "La Nación",
+   "t": {
+    "en": "Recoleta street closed after school wall collapse",
+    "es": "Cierran una calle de Recoleta por un derrumbe",
+    "sk": "V Recolete zavreli ulicu po páde steny školy"
+   },
+   "u": "https://www.lanacion.com.ar/sociedad/alarma-en-nochebuena-cierran-una-calle-de-recoleta-por-el-derrumbe-de-la-pared-lateral-de-una-nid26122026/"
+  }
+ ],
+ "wx": "[[\"2026-12-28\",0,29,18,0],[\"2026-12-29\",0,32,21,2],[\"2026-12-30\",95,26,14,62],[\"2026-12-31\",0,25,10,0],[\"2027-01-01\",3,27,15,0],[\"2027-01-02\",2,28,20,0],[\"2027-01-03\",3,30,19,0]]"
+}

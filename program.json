@@ -1,0 +1,460 @@
+{
+ "note": "Weekly programme. d: 1 = Monday … 7 = Sunday. s = usual start. v = venue key.",
+ "venues": {
+  "marabu": "Salón Marabú, Maipú 365",
+  "beso": "El Beso, Riobamba 416",
+  "gricel": "Club Gricel, La Rioja 1180",
+  "canning": "Salón Canning, Av. Scalabrini Ortiz 1331",
+  "viruta": "La Viruta, Armenia 1366",
+  "zorzal": "El Zorzal Cultural, Zelaya 3002",
+  "malcolm": "Club Villa Malcolm, Av. Córdoba 5064",
+  "humberto": "Lo de Celia, Humberto 1° 1783",
+  "peru": "Maldita Milonga, Perú 571",
+  "maipu444": "Maipú 444, Maipú 444",
+  "rp": "La Comedia Tango, Rodríguez Peña 1074",
+  "callao": "La Paz Arriba, Av. Callao 1082",
+  "sarmiento": "C. C. Macedonia, Sarmiento 3632",
+  "glorieta": "La Glorieta de Belgrano, Echeverría 1782, Barrancas de Belgrano",
+  "mariposita": "Mariposita de San Telmo, Carlos Calvo 950",
+  "emt": "Escuela Mundial de Tango, Florida 656",
+  "dni": "DNI Tango, Bulnes 1011",
+  "palque": "Pa’l Que Guste, Talcahuano 949",
+  "cultura": "Casa de la Cultura, Av. de Mayo 575"
+ },
+ "events": [
+  {
+   "v": "gricel",
+   "d": 1,
+   "s": "18:00",
+   "n": "La Milonga de Lucy",
+   "t": "m"
+  },
+  {
+   "v": "marabu",
+   "d": 1,
+   "s": "22:00",
+   "n": "Pipí Cucú Dance Club",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 1,
+   "s": "22:15",
+   "n": "La Práctica de los Lunes",
+   "t": "p"
+  },
+  {
+   "v": "rp",
+   "d": 1,
+   "s": "22:00",
+   "n": "Muy Lunes Tango",
+   "t": "m"
+  },
+  {
+   "v": "malcolm",
+   "d": 1,
+   "s": "20:30",
+   "n": "El Motivo Tango",
+   "t": "m"
+  },
+  {
+   "v": "sarmiento",
+   "d": 2,
+   "s": "20:30",
+   "n": "Tangotica",
+   "t": "m"
+  },
+  {
+   "v": "glorieta",
+   "d": 1,
+   "s": "20:00",
+   "n": "Lunes Milongueros",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 2,
+   "s": "21:00",
+   "n": "Milonga Cachirulo",
+   "t": "m"
+  },
+  {
+   "v": "marabu",
+   "d": 2,
+   "s": "22:30",
+   "n": "Milonga Parakultural",
+   "t": "m"
+  },
+  {
+   "v": "callao",
+   "d": 2,
+   "s": "22:00",
+   "n": "Muy Martes Tango",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 3,
+   "s": "14:00",
+   "n": "Perfume de Mujer",
+   "t": "m"
+  },
+  {
+   "v": "zorzal",
+   "d": 3,
+   "s": "21:00",
+   "n": "Tango Bar Milonga",
+   "t": "m"
+  },
+  {
+   "v": "humberto",
+   "d": 3,
+   "s": "18:15",
+   "n": "Barajando",
+   "t": "m"
+  },
+  {
+   "v": "viruta",
+   "d": 3,
+   "s": "23:00",
+   "n": "La Viruta",
+   "t": "m"
+  },
+  {
+   "v": "maipu444",
+   "d": 3,
+   "s": "22:00",
+   "n": "Bohemia",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 4,
+   "s": "15:00",
+   "n": "Tango Camargo",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 4,
+   "s": "20:30",
+   "n": "Milonga Lujos",
+   "t": "m"
+  },
+  {
+   "v": "marabu",
+   "d": 4,
+   "s": "21:00",
+   "n": "El Milongón de La Tradicional",
+   "t": "m"
+  },
+  {
+   "v": "peru",
+   "d": 4,
+   "s": "22:30",
+   "n": "Maldita Milonga",
+   "t": "m"
+  },
+  {
+   "v": "rp",
+   "d": 4,
+   "s": "15:00",
+   "n": "El Chamuyo",
+   "t": "m"
+  },
+  {
+   "v": "zorzal",
+   "d": 4,
+   "s": "20:00",
+   "n": "Zorzal Tango",
+   "t": "m"
+  },
+  {
+   "v": "gricel",
+   "d": 5,
+   "s": "21:00",
+   "n": "Yira Yira",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 5,
+   "s": "22:00",
+   "n": "Bravita Milonga",
+   "t": "m"
+  },
+  {
+   "v": "marabu",
+   "d": 5,
+   "s": "22:30",
+   "n": "Milonga Parakultural",
+   "t": "m"
+  },
+  {
+   "v": "humberto",
+   "d": 5,
+   "s": "19:00",
+   "n": "Remembranzas",
+   "t": "m"
+  },
+  {
+   "v": "viruta",
+   "d": 5,
+   "s": "23:00",
+   "n": "La Viruta",
+   "t": "m"
+  },
+  {
+   "v": "gricel",
+   "d": 6,
+   "s": "15:30",
+   "n": "La Matineta",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 6,
+   "s": "15:00",
+   "n": "Tango Camargo",
+   "t": "m"
+  },
+  {
+   "v": "canning",
+   "d": 6,
+   "s": "18:00",
+   "n": "Milonga de Buenos Aires",
+   "t": "m"
+  },
+  {
+   "v": "beso",
+   "d": 6,
+   "s": "21:00",
+   "n": "Milonga Cachirulo",
+   "t": "m"
+  },
+  {
+   "v": "marabu",
+   "d": 6,
+   "s": "22:30",
+   "n": "Milonga Malena",
+   "t": "m"
+  },
+  {
+   "v": "viruta",
+   "d": 6,
+   "s": "23:30",
+   "n": "La Viruta – Luis Solanas",
+   "t": "m"
+  },
+  {
+   "v": "rp",
+   "d": 6,
+   "s": "15:00",
+   "n": "A Media Luz",
+   "t": "m"
+  },
+  {
+   "v": "glorieta",
+   "d": 6,
+   "s": "18:30",
+   "n": "La Glorieta – milonga abierta",
+   "t": "m"
+  },
+  {
+   "v": "marabu",
+   "d": 7,
+   "s": "21:00",
+   "n": "De Caravana",
+   "t": "m"
+  },
+  {
+   "v": "gricel",
+   "d": 7,
+   "s": "20:00",
+   "n": "La Porteña",
+   "t": "m"
+  },
+  {
+   "v": "viruta",
+   "d": 7,
+   "s": "23:00",
+   "n": "La Viruta",
+   "t": "m"
+  },
+  {
+   "v": "malcolm",
+   "d": 7,
+   "s": "20:00",
+   "n": "La Chiflada",
+   "t": "m"
+  },
+  {
+   "v": "rp",
+   "d": 7,
+   "s": "21:00",
+   "n": "Milonga de los Domingos",
+   "t": "m"
+  },
+  {
+   "v": "glorieta",
+   "d": 7,
+   "s": "19:00",
+   "n": "La Glorieta – milonga abierta",
+   "t": "m"
+  },
+  {
+   "v": "emt",
+   "d": 1,
+   "s": "18:30",
+   "n": "Tango tradicional a milonga",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 1,
+   "s": "19:00",
+   "n": "Začiatočníci",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 1,
+   "s": "20:00",
+   "n": "Milonga od nuly",
+   "t": "k"
+  },
+  {
+   "v": "beso",
+   "d": 1,
+   "s": "15:00",
+   "n": "Tango Camargo",
+   "t": "m"
+  },
+  {
+   "v": "mariposita",
+   "d": 2,
+   "s": "19:00",
+   "n": "Začiatočníci",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 2,
+   "s": "20:00",
+   "n": "Stredne pokročilí, obe roly",
+   "t": "k"
+  },
+  {
+   "v": "emt",
+   "d": 3,
+   "s": "18:30",
+   "n": "Tango I a II, technika",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 3,
+   "s": "19:00",
+   "n": "Začiatočníci",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 3,
+   "s": "20:00",
+   "n": "Mierne až stredne pokročilí",
+   "t": "k"
+  },
+  {
+   "v": "cultura",
+   "d": 3,
+   "s": "19:00",
+   "n": "Peña v Casa de la Cultura",
+   "t": "f"
+  },
+  {
+   "v": "beso",
+   "d": 4,
+   "s": "12:00",
+   "n": "Folklór v El Beso",
+   "t": "f"
+  },
+  {
+   "v": "mariposita",
+   "d": 4,
+   "s": "19:00",
+   "n": "Začiatočníci",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 4,
+   "s": "20:00",
+   "n": "Stredne pokročilí",
+   "t": "k"
+  },
+  {
+   "v": "palque",
+   "d": 4,
+   "s": "21:00",
+   "n": "Peña Pa’l Que Guste",
+   "t": "f"
+  },
+  {
+   "v": "emt",
+   "d": 5,
+   "s": "18:30",
+   "n": "La previa de los viernes",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 5,
+   "s": "19:00",
+   "n": "Začiatočníci",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 5,
+   "s": "20:00",
+   "n": "Mierne až stredne pokročilí",
+   "t": "k"
+  },
+  {
+   "v": "beso",
+   "d": 6,
+   "s": "12:00",
+   "n": "Zamba a chacarera",
+   "t": "f"
+  },
+  {
+   "v": "mariposita",
+   "d": 6,
+   "s": "14:00",
+   "n": "Technika",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 6,
+   "s": "15:00",
+   "n": "Tango",
+   "t": "k"
+  },
+  {
+   "v": "mariposita",
+   "d": 6,
+   "s": "16:00",
+   "n": "Práctica s učiteľmi",
+   "t": "p"
+  },
+  {
+   "v": "mariposita",
+   "d": 7,
+   "s": "18:00",
+   "n": "Začiatočníci",
+   "t": "k"
+  }
+ ]
+}
