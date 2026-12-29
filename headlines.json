@@ -1,6 +1,69 @@
 {
- "at": "2026-12-29T11:10:34Z",
+ "at": "2026-12-29T20:02:13Z",
  "items": [
+  {
+   "t": "Habrá cortes y desvíos el último día del año en CABA por una carrera: dónde estará cerrado al tránsito",
+   "u": "https://www.infobae.com/sociedad/2026/12/29/habra-cortes-y-desvios-el-ultimo-dia-del-ano-en-caba-por-una-carrera-donde-estara-cerrado-al-transito/",
+   "src": "Infobae",
+   "l": "es",
+   "d": "2026-12-29T19:28:02Z"
+  },
+  {
+   "t": "Alerta por la calidad del agua en Brasil: las nuevas medidas que afectan a los destinos favoritos de los argentinos",
+   "u": "https://www.lanacion.com.ar/sociedad/alerta-por-la-calidad-del-agua-en-brasil-las-nuevas-medidas-que-afectan-a-los-destinos-favoritos-de-nid29122026/",
+   "src": "La Nación",
+   "l": "es",
+   "d": "2026-12-29T19:00:13Z"
+  },
+  {
+   "t": "Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas severas y acumulados destacados en todas estas provincias de la Argentina",
+   "u": "https://www.lanacion.com.ar/sociedad/llega-un-brusco-cambio-de-tiempo-antes-de-ano-nuevo-alerta-por-inestabilidad-tormentas-severas-y-nid28122026/",
+   "src": "La Nación",
+   "l": "es",
+   "d": "2026-12-29T18:03:47Z"
+  },
+  {
+   "t": "Argentina hikes price tag for golden passports to US$500,000",
+   "u": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
+   "src": "Buenos Aires Times",
+   "l": "en",
+   "d": "2026-12-29T17:54:08Z"
+  },
+  {
+   "t": "Over 20,000 people evacuated in massive floods in six provinces",
+   "u": "https://buenosairesherald.com/society/over-20000-people-evacuated-in-massive-floods-in-six-provinces",
+   "src": "Buenos Aires Herald",
+   "l": "en",
+   "d": "2026-12-29T15:49:39Z"
+  },
+  {
+   "t": "United Cup 2027: What is this tennis tournament and when is Argentina playing?",
+   "u": "https://buenosairesherald.com/sports/tennis/united-cup-2027-what-is-this-tennis-tournament-and-when-is-argentina-playing",
+   "src": "Buenos Aires Herald",
+   "l": "en",
+   "d": "2026-12-29T15:41:26Z"
+  },
+  {
+   "t": "Argentine VP says Peronist officials are being convicted with ‘deliberate intent’",
+   "u": "https://buenosairesherald.com/politics/argentine-vp-says-peronist-convictions-come-with-deliberate-intent",
+   "src": "Buenos Aires Herald",
+   "l": "en",
+   "d": "2026-12-29T15:37:16Z"
+  },
+  {
+   "t": "Una seguidilla de accidentes de tránsito complicó la mañana en distintos barrios porteños",
+   "u": "https://www.infobae.com/sociedad/2026/12/29/una-seguidilla-de-accidentes-de-transito-complico-la-manana-en-distintos-barrios-portenos/",
+   "src": "Infobae",
+   "l": "es",
+   "d": "2026-12-29T15:00:14Z"
+  },
+  {
+   "t": "Vice-President Villarruel casts doubt on Milei’s re-election chances in interview",
+   "u": "https://www.batimes.com.ar/news/argentina/vice-president-villarruel-casts-doubt-on-mileis-re-election-chances-in-interview.phtml",
+   "src": "Buenos Aires Times",
+   "l": "en",
+   "d": "2026-12-29T11:29:19Z"
+  },
   {
    "t": "Preocupación por El Niño: cuáles son las ciudades que permanecen en alerta de evacuación por las fuertes crecidas",
    "u": "https://www.infobae.com/sociedad/2026/12/28/preocupacion-por-el-nino-cuales-son-las-ciudades-que-permanecen-en-alerta-de-evacuacion-por-las-fuertes-crecidas/",
@@ -65,20 +128,6 @@
    "d": "2026-12-28T23:55:59Z"
   },
   {
-   "t": "Se activó una alerta amarilla por tormentas para el martes 29 y miércoles 30 de diciembre: las provincias afectadas y los horarios",
-   "u": "https://www.lanacion.com.ar/sociedad/se-activo-una-alerta-amarilla-por-tormentas-para-el-martes-29-y-miercoles-30-de-diciembre-las-nid28122026/",
-   "src": "La Nación",
-   "l": "es",
-   "d": "2026-12-28T23:02:26Z"
-  },
-  {
-   "t": "Llega un brusco cambio de tiempo antes de Año Nuevo: alerta por inestabilidad, tormentas severas y acumulados destacados en todas estas provincias de la Argentina",
-   "u": "https://www.lanacion.com.ar/sociedad/llega-un-brusco-cambio-de-tiempo-antes-de-ano-nuevo-alerta-por-inestabilidad-tormentas-severas-y-nid28122026/",
-   "src": "La Nación",
-   "l": "es",
-   "d": "2026-12-28T22:12:00Z"
-  },
-  {
    "t": "Mercuria set to bring first oil imports to Argentina since 2018",
    "u": "https://www.batimes.com.ar/news/economy/mercuria-set-to-bring-first-oil-imports-to-argentina-since-2018.phtml",
    "src": "Buenos Aires Times",
@@ -114,7 +163,7 @@
    "d": "2026-12-28T15:59:16Z"
   },
   {
-   "t": "Javier Milei to travel to US amid offensive against Cuba",
+   "t": "Javier Milei travels to US amid offensive against Cuba",
    "u": "https://buenosairesherald.com/politics/javier-milei-to-travel-to-us-amid-offensive-against-cuba",
    "src": "Buenos Aires Herald",
    "l": "en",
@@ -147,20 +196,6 @@
    "src": "Buenos Aires Times",
    "l": "en",
    "d": "2026-12-27T13:17:25Z"
-  },
-  {
-   "t": "Consumption drop continues, as experts don’t expect improvement in 2027",
-   "u": "https://buenosairesherald.com/economics/consumption-drop-continues-as-experts-dont-expect-improvement-in-2027",
-   "src": "Buenos Aires Herald",
-   "l": "en",
-   "d": "2026-12-26T13:22:21Z"
-  },
-  {
-   "t": "Milei predicts 'inevitable end' to inflation in Argentina",
-   "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
-   "src": "Buenos Aires Times",
-   "l": "en",
-   "d": "2026-12-26T12:54:31Z"
   }
  ]
 }
