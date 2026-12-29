@@ -3,6 +3,13 @@ import fs from 'node:fs';
 const D=new URL('./',import.meta.url),read=f=>JSON.parse(fs.readFileSync(new URL(f,D),'utf8')),bad=[],ok=(c,m)=>{if(!c)bad.push(m);};
 const isDay=x=>/^\d{4}-\d\d-\d\d$/.test(x)&&!Number.isNaN(Date.parse(x)),isTime=x=>/^([01]\d|2[0-3]):[0-5]\d$/.test(x),url=x=>/^https:\/\/[^\s"<>]+$/.test(x),dow=x=>(new Date(x+'T12:00Z').getUTCDay()+6)%7+1;
 const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires'}).format(new Date()),text=(o,max,m)=>{for(const l of['sk','en','es'])ok(typeof o?.[l]==='string'&&o[l].trim()&&o[l].length<=max&&!/[<>]/.test(o[l]),`${m} ${l}: chýba, je dlhé alebo má značky`);};
+const stamp=x=>/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\dZ$/.test(x)&&!Number.isNaN(Date.parse(x)),end=m=>{if(bad.length){console.error('NEZVEREJŇUJ:\n- '+bad.join('\n- '));process.exit(1);}console.log(m);};
+// titulky z RSS (zapisuje ich GitHub, nie denná úloha)
+if(fs.existsSync(new URL('headlines.json',D))){const h=read('headlines.json');ok(stamp(h.at)&&Array.isArray(h.items)&&h.items.length>0&&h.items.length<=30,'headlines');for(const x of h.items||[]){const m='titulok '+JSON.stringify(x).slice(0,120);ok(typeof x.t==='string'&&x.t.length>=12&&x.t.length<=200&&!/[<>]/.test(x.t)&&url(x.u)&&stamp(x.d)&&['en','es'].includes(x.l)&&typeof x.src==='string',m);}}
+if(process.argv.includes('--headlines')){end('titulky v poriadku');process.exit(0);}
+// víkend: tipy na piatok až nedeľu
+if(fs.existsSync(new URL('weekend.json',D))){const w=read('weekend.json');ok(isDay(w.from)&&dow(w.from)===5&&isDay(w.to)&&dow(w.to)===7&&(Date.parse(w.to)-Date.parse(w.from))===1728e5&&isDay(w.checked),'víkend musí byť piatok až nedeľa');ok(Array.isArray(w.items)&&w.items.length<=8,'víkend: najviac 8 tipov');
+ for(const[i,x]of(w.items||[]).entries()){const m='víkend '+(i+1)+' ';ok(typeof x.n==='string'&&x.n.length>2&&x.n.length<=70&&!/[<>]/.test(x.n),m+'názov');ok(Array.isArray(x.d)&&x.d.length===2&&x.d.every(isDay)&&x.d[0]<=x.d[1]&&x.d[0]>=w.from&&x.d[1]<=w.to,m+'dni mimo víkendu');ok(x.h===''||/^([01]\d|2[0-3]):[0-5]\d(–([01]\d|2[0-3]):[0-5]\d)?$/.test(x.h),m+'čas HH:MM alebo HH:MM–HH:MM');ok(typeof x.p==='string'&&x.p.length>3&&x.p.length<=110&&!/[<>]/.test(x.p),m+'miesto');ok(typeof x.f==='boolean',m+'f je true alebo false');text(x.s,150,m+'veta');ok(url(x.u)&&typeof x.src==='string'&&x.src&&x.src.length<40,m+'zdroj');}}
 const P=read('program.json'),n=read('news.json'),u=read('updates.json');
 ok(isDay(n.date)&&n.date<=today,'news.date');ok(Array.isArray(n.items)&&n.items.length>=1&&n.items.length<=10,'news.items: 1 až 10');
 for(const[i,x]of(n.items||[]).entries()){text(x.t,90,`správa ${i+1} titulok`);text(x.s,170,`správa ${i+1} veta`);ok(url(x.u),`správa ${i+1} adresa`);ok(typeof x.src==='string'&&x.src.length<40,`správa ${i+1} zdroj`);}
@@ -13,5 +20,4 @@ ok(Array.isArray(u.exceptions)&&Array.isArray(u.extra),'updates: exceptions a ex
 for(const x of u.exceptions||[]){const m=JSON.stringify(x);ok(isDay(x.iso)&&P.events.some(e=>e.v===x.v&&e.s===x.s&&e.d===dow(x.iso)),'výnimka nesedí na program: '+m);ok(['confirmed','changed','cancelled','unlisted'].includes(x.status)&&url(x.source)&&isDay(x.checked),'výnimka: '+m);ok(x.status!=='changed'||isTime(x.start)&&(!x.end||isTime(x.end))&&(!x.lesson||isTime(x.lesson)),'nový čas: '+m);}
 for(const x of u.extra||[]){const m=JSON.stringify(x);ok(isDay(x.iso)&&P.venues[x.v]&&typeof x.n==='string'&&x.n.length<80&&!/[<>]/.test(x.n)&&isTime(x.s)&&(!x.e||isTime(x.e))&&(!x.k||isTime(x.k))&&url(x.source)&&isDay(x.checked),'jednorazová akcia: '+m);}
 const key=x=>x.iso+x.v+x.s,k=(u.exceptions||[]).map(key);ok(new Set(k).size===k.length,'výnimky sa opakujú');
-if(bad.length){console.error('NEZVEREJŇUJ:\n- '+bad.join('\n- '));process.exit(1);}
-console.log(`v poriadku: ${n.items.length} správ, ${u.exceptions.length} výnimiek, ${u.extra.length} akcií`);
+end(`v poriadku: ${n.items.length} správ, ${u.exceptions.length} výnimiek, ${u.extra.length} akcií`);

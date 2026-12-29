@@ -1,0 +1,30 @@
+name: headlines
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [headlines.mjs, .github/workflows/headlines.yml]
+permissions:
+  contents: write
+concurrency: headlines
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node headlines.mjs
+      - run: node check.mjs --headlines
+      - name: publish
+        run: |
+          git config user.name "BA data"
+          git config user.email "ba-data@users.noreply.github.com"
+          git add headlines.json
+          git commit -m "Headlines $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin main && exit 0; sleep 5; done
+          exit 1

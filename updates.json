@@ -162,14 +162,6 @@
   },
   {
    "iso": "2026-12-31",
-   "v": "rp",
-   "s": "15:00",
-   "status": "unlisted",
-   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
-   "checked": "2026-12-28"
-  },
-  {
-   "iso": "2026-12-31",
    "v": "zorzal",
    "s": "20:00",
    "status": "unlisted",
@@ -213,14 +205,6 @@
    "v": "emt",
    "s": "18:30",
    "status": "cancelled",
-   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
-   "checked": "2026-12-28"
-  },
-  {
-   "iso": "2027-01-01",
-   "v": "marabu",
-   "s": "22:30",
-   "status": "unlisted",
    "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
    "checked": "2026-12-28"
   },
@@ -269,14 +253,6 @@
    "v": "glorieta",
    "s": "18:30",
    "status": "confirmed",
-   "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
-   "checked": "2026-12-28"
-  },
-  {
-   "iso": "2027-01-02",
-   "v": "rp",
-   "s": "15:00",
-   "status": "cancelled",
    "source": "https://www.hoy-milonga.com/buenos-aires/en/milongas",
    "checked": "2026-12-28"
   },
