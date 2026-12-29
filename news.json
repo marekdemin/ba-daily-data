@@ -1,62 +1,91 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "items": [
   {
-   "s": {
-    "en": "Gusts may top 90 km/h; the city itself is not named among the alert areas.",
-    "es": "Las ráfagas pueden pasar los 90 km/h; la Ciudad no figura entre las zonas alcanzadas.",
-    "sk": "V nárazoch môže prekročiť 90 km/h; samotné mesto sa medzi oblasťami s výstrahou neuvádza."
-   },
-   "src": "La Nación",
    "t": {
-    "en": "Yellow wind alert for Buenos Aires Province",
-    "es": "Alerta amarilla por viento en la provincia",
-    "sk": "Výstraha pred vetrom v provincii Buenos Aires"
+    "sk": "Beh San Silvestre uzavrie ulice v centre",
+    "en": "San Silvestre race closes downtown streets",
+    "es": "La San Silvestre corta calles del centro"
    },
-   "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-vientos-fuertes-para-este-lunes-28-de-diciembre-las-provincias-nid28122026/"
+   "s": {
+    "sk": "Uzávierky pri Av. 9 de Julio začínajú dnes o 12:00; na trati budú vo štvrtok 5:30–9:30.",
+    "en": "Closures near Av. 9 de Julio start today at noon; the course is shut Thursday 5:30–9:30.",
+    "es": "Hay cortes junto a la 9 de Julio desde hoy a las 12; el jueves cierran el recorrido de 5:30 a 9:30."
+   },
+   "src": "Buenos Aires Ciudad",
+   "u": "https://buenosaires.gob.ar/noticias/san-silvestre-buenos-aires-conoce-las-afectaciones-al-transito"
   },
   {
-   "s": {
-    "en": "The estimate is 3.2–3.8%; a subte ride with a registered SUBE would cost about 2,034 pesos.",
-    "es": "Se estima entre 3,2% y 3,8%; con SUBE registrada, el subte te costaría unos $2.034.",
-    "sk": "Odhad je 3,2 až 3,8 %; metro s registrovanou kartou SUBE by stálo asi 2 034 pesos."
-   },
-   "src": "La Nación",
    "t": {
-    "en": "Subte and bus fares to rise in January",
-    "es": "Suben el subte y los colectivos en enero",
-    "sk": "Metro a autobusy v januári zdražejú"
+    "sk": "Metro na Silvestra jazdí len do 21:30",
+    "en": "Subte closes at 21:30 on New Year's Eve",
+    "es": "El subte cierra a las 21:30 en Fin de Año"
    },
-   "u": "https://www.lanacion.com.ar/sociedad/aumentan-los-colectivos-y-el-subte-en-el-amba-cuanto-costara-viajar-desde-enero-de-2027-nid17122026/"
+   "s": {
+    "sk": "Vo štvrtok premáva od 6:00 do 21:30, na Nový rok od 8:00 do 22:00.",
+    "en": "It runs 6:00 to 21:30 on Thursday and 8:00 to 22:00 on New Year's Day.",
+    "es": "El jueves funciona de 6 a 21:30 y el 1° de enero, de 8 a 22. Organizá la vuelta con tiempo."
+   },
+   "src": "Buenos Aires Ciudad",
+   "u": "https://buenosaires.gob.ar/noticias/asi-funcionara-el-subte-durante-navidad-y-ano-nuevo"
   },
   {
-   "s": {
-    "en": "These are selling rates published early Monday; buying rates are 1,605 and 1,685 pesos.",
-    "es": "Son valores de venta publicados el lunes temprano; si vendés, te pagan $1.605 y $1.685.",
-    "sk": "Ide o predajné kurzy zverejnené v pondelok ráno; výkup je 1 605 a 1 685 pesos."
-   },
-   "src": "Ámbito",
    "t": {
-    "en": "Dollar: official 1,655, blue 1,705 pesos",
-    "es": "Dólar: oficial a $1.655 y blue a $1.705",
-    "sk": "Dolár: oficiálne 1 655, blue 1 705 pesos"
+    "sk": "Na Silvestra rátaj s menej autobusmi a vlakmi",
+    "en": "Expect fewer buses and trains on New Year's Eve",
+    "es": "Esperá menos colectivos y trenes en Fin de Año"
    },
-   "u": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-28-diciembre-n6360095"
+   "s": {
+    "sk": "Autobusov ubudne od štvrtka popoludnia; presné časy vlakov ešte neboli známe, over si ich.",
+    "en": "Buses thin out from Thursday afternoon; exact train times were not out yet, so check first.",
+    "es": "Desde el jueves a la tarde pasan menos colectivos; faltaban los horarios de trenes, consultalos."
+   },
+   "src": "Redacción Norte",
+   "u": "https://www.redaccionnorte.com.ar/ano-nuevo-2027-como-funcionaran-los-trenes-y-colectivos-el-31-de-diciembre-y-el-1-de-enero/"
   },
   {
+   "t": {
+    "sk": "Výstraha pred búrkami v provincii Buenos Aires",
+    "en": "Storm alert for Buenos Aires Province",
+    "es": "Alerta por tormentas en la provincia"
+   },
    "s": {
-    "en": "A side wall of a historic school came down on Christmas Eve.",
-    "es": "En Nochebuena se cayó una pared lateral de una escuela histórica.",
-    "sk": "Na Štedrý večer sa zrútila bočná stena historickej školy."
+    "sk": "Nárazy môžu mať do 90 km/h; mesto vo výstrahe nie je, dážď s bleskami tam čakajú v stredu.",
+    "en": "Gusts could reach 90 km/h; the city is not on alert but expects rain and lightning on Wednesday.",
+    "es": "Puede haber ráfagas de 90 km/h; la Ciudad no tiene alerta, pero el miércoles llegan lluvia y rayos."
    },
    "src": "La Nación",
+   "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-vientos-fuertes-para-este-martes-29-de-diciembre-las-provincias-nid29122026/"
+  },
+  {
    "t": {
-    "en": "Recoleta street closed after school wall collapse",
-    "es": "Cierran una calle de Recoleta por un derrumbe",
-    "sk": "V Recolete zavreli ulicu po páde steny školy"
+    "sk": "Dolár: oficiálne 1 655, blue 1 720 pesos",
+    "en": "Dollar: official 1,655, blue 1,720 pesos",
+    "es": "Dólar: oficial a $1.655 y blue a $1.720"
    },
-   "u": "https://www.lanacion.com.ar/sociedad/alarma-en-nochebuena-cierran-una-calle-de-recoleta-por-el-derrumbe-de-la-pared-lateral-de-una-nid26122026/"
+   "s": {
+    "sk": "Ide o predajné kurzy z utorka skoro ráno; výkup je 1 605 a 1 668,40 pesa.",
+    "en": "These are selling rates from early Tuesday; buying rates are 1,605 and 1,668.40 pesos.",
+    "es": "Son valores de venta del martes temprano; si vendés, te pagan $1.605 y $1.668,40."
+   },
+   "src": "La Nación",
+   "u": "https://www.lanacion.com.ar/economia/dolar/dolar-blue-hoy-a-cuanto-cotiza-el-martes-29-de-diciembre-nid29122026/"
+  },
+  {
+   "t": {
+    "sk": "Argentína podporila USA po údere na Kubu",
+    "en": "Argentina backs US after strike on Cuba",
+    "es": "Argentina respalda a EE. UU. tras el ataque a Cuba"
+   },
+   "s": {
+    "sk": "Ministerstvo zahraničia zároveň odporučilo Argentínčanom, aby na Kubu necestovali.",
+    "en": "The Foreign Ministry also advised Argentines not to travel to the island.",
+    "es": "La Cancillería también recomendó a los argentinos no viajar a la isla."
+   },
+   "src": "Buenos Aires Herald",
+   "u": "https://buenosairesherald.com/politics/argentina-formally-backs-trump-after-us-strike-on-cuba"
   }
  ],
- "wx": "[[\"2026-12-28\",0,29,18,0],[\"2026-12-29\",0,32,21,2],[\"2026-12-30\",95,26,14,62],[\"2026-12-31\",0,25,10,0],[\"2027-01-01\",3,27,15,0],[\"2027-01-02\",2,28,20,0],[\"2027-01-03\",3,30,19,0]]"
+ "wx": "[[\"2026-12-29\",2,32,22,10]]",
+ "fb": "[]"
 }
