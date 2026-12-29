@@ -3,90 +3,10 @@
  "to": "2027-01-03",
  "checked": "2026-12-29",
  "items": [
-  {
-   "n": "Goya en Buenos Aires",
-   "d": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "h": "10:00–19:30",
-   "p": "Museo Nacional de Bellas Artes, Av. del Libertador 1473",
-   "f": true,
-   "s": {
-    "sk": "Výstava o Goyovi v národnom múzeu, končí sa 17. januára. V piatok 1. 1. je zatvorené.",
-    "en": "A Goya exhibition at the national fine arts museum, on until 17 January. Closed on Friday 1 January.",
-    "es": "Una muestra de Goya en el Bellas Artes, hasta el 17 de enero. El viernes 1 está cerrado."
-   },
-   "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027",
-   "src": "Vidriera Buenos Aires"
-  },
-  {
-   "n": "Viva Frida",
-   "d": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "h": "12:00–20:00",
-   "p": "Malba, Av. Figueroa Alcorta 3415",
-   "f": false,
-   "s": {
-    "sk": "Výstava o Fride Kahlo v múzeu Malba v Palerme, potrvá do marca. V piatok 1. 1. je zatvorené.",
-    "en": "A Frida Kahlo exhibition at Malba in Palermo, on until March. Closed on Friday 1 January.",
-    "es": "Una muestra sobre Frida Kahlo en el Malba, hasta marzo. El viernes 1 está cerrado."
-   },
-   "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027",
-   "src": "Vidriera Buenos Aires"
-  },
-  {
-   "n": "Paseo de las Esculturas",
-   "d": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "h": "",
-   "p": "Museo Nacional de Bellas Artes, Av. del Libertador 1473",
-   "f": true,
-   "s": {
-    "sk": "Sochy vonku pri múzeu, dobré na rannú prechádzku pred horúčavou.",
-    "en": "Sculptures outside the museum, good for a morning walk before the heat.",
-    "es": "Esculturas al aire libre junto al museo, ideal para la mañana antes del calor."
-   },
-   "u": "https://60plus.community/actividades/enero",
-   "src": "60plus"
-  },
-  {
-   "n": "MACBA: arte contemporáneo",
-   "d": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "h": "12:00–19:00",
-   "p": "MACBA, Av. San Juan 328",
-   "f": false,
-   "s": {
-    "sk": "Súčasné umenie v San Telme, dá sa spojiť s nedeľným trhom na Defense.",
-    "en": "Contemporary art in San Telmo, easy to combine with the Sunday fair on Defensa.",
-    "es": "Arte contemporáneo en San Telmo, para combinar con la feria del domingo en Defensa."
-   },
-   "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027",
-   "src": "Vidriera Buenos Aires"
-  },
-  {
-   "n": "Van Gogh Inmersivo",
-   "d": [
-    "2027-01-02",
-    "2027-01-03"
-   ],
-   "h": "",
-   "p": "Teatro Colón, Cerrito 628",
-   "f": false,
-   "s": {
-    "sk": "Premietaná výstava o Van Goghovi v Teatro Colón, do 28. februára. Hodiny a lístky si over.",
-    "en": "A projected Van Gogh show at Teatro Colón, until 28 February. Check times and tickets.",
-    "es": "Una experiencia inmersiva de Van Gogh en el Colón, hasta el 28 de febrero. Confirmá horarios y entradas."
-   },
-   "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027",
-   "src": "Vidriera Buenos Aires"
-  }
+  {"n": "Goya en Buenos Aires", "d": ["2027-01-02", "2027-01-03"], "h": "10:00–19:30", "p": "Museo Nacional de Bellas Artes, Av. del Libertador 1473", "f": true, "s": {"sk": "Výstava o Goyovi v národnom múzeu, končí sa 17. januára. V piatok 1. 1. je zatvorené.", "en": "A Goya exhibition at the national fine arts museum, on until 17 January. Closed on Friday 1 January.", "es": "Una muestra de Goya en el Bellas Artes, hasta el 17 de enero. El viernes 1 está cerrado."}, "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027", "src": "Vidriera Buenos Aires"},
+  {"n": "Viva Frida", "d": ["2027-01-02", "2027-01-03"], "h": "12:00–20:00", "p": "Malba, Av. Figueroa Alcorta 3415", "f": false, "s": {"sk": "Výstava o Fride Kahlo v múzeu Malba v Palerme, potrvá do marca. V piatok 1. 1. je zatvorené.", "en": "A Frida Kahlo exhibition at Malba in Palermo, on until March. Closed on Friday 1 January.", "es": "Una muestra sobre Frida Kahlo en el Malba, hasta marzo. El viernes 1 está cerrado."}, "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027", "src": "Vidriera Buenos Aires"},
+  {"n": "Paseo de las Esculturas", "d": ["2027-01-02", "2027-01-03"], "h": "09:00", "p": "Museo Nacional de Bellas Artes, Av. del Libertador 1473", "f": true, "s": {"sk": "Sochy vonku pri múzeu, dobré na rannú prechádzku pred horúčavou.", "en": "Sculptures outside the museum, good for a morning walk before the heat.", "es": "Esculturas al aire libre junto al museo, ideal para la mañana antes del calor."}, "u": "https://60plus.community/actividades/enero", "src": "60plus"},
+  {"n": "MACBA: arte contemporáneo", "d": ["2027-01-02", "2027-01-03"], "h": "12:00–19:00", "p": "MACBA, Av. San Juan 328", "f": false, "s": {"sk": "Súčasné umenie v San Telme, dá sa spojiť s nedeľným trhom na Defense.", "en": "Contemporary art in San Telmo, easy to combine with the Sunday fair on Defensa.", "es": "Arte contemporáneo en San Telmo, para combinar con la feria del domingo en Defensa."}, "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027", "src": "Vidriera Buenos Aires"},
+  {"n": "Van Gogh Inmersivo", "d": ["2027-01-02", "2027-01-03"], "h": "", "p": "Teatro Colón, Cerrito 628", "f": false, "s": {"sk": "Premietaná výstava o Van Goghovi v Teatro Colón, do 28. februára. Hodiny a lístky si over.", "en": "A projected Van Gogh show at Teatro Colón, until 28 February. Check times and tickets.", "es": "Una experiencia inmersiva de Van Gogh en el Colón, hasta el 28 de febrero. Confirmá horarios y entradas."}, "u": "https://vidrierabuenosaires.com/blog/agenda-cultural-buenos-aires-enero-2027", "src": "Vidriera Buenos Aires"}
  ]
 }
