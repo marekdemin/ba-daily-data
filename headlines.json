@@ -1,6 +1,27 @@
 {
- "at": "2027-01-01T11:14:37Z",
+ "at": "2027-01-01T19:56:05Z",
  "items": [
+  {
+   "t": "Aumenta el saldo negativo de la tarjeta SUBE: desde cuándo rige y cuál es el nuevo monto",
+   "u": "https://www.lanacion.com.ar/sociedad/aumenta-el-saldo-negativo-de-la-tarjeta-sube-desde-cuando-rige-y-cual-es-el-nuevo-monto-nid01012027/",
+   "src": "La Nación",
+   "l": "es",
+   "d": "2027-01-01T19:05:38Z"
+  },
+  {
+   "t": "Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar en colectivo y subte desde hoy",
+   "u": "https://www.lanacion.com.ar/sociedad/nuevo-aumento-de-transporte-publico-en-el-amba-de-enero-2027-cuanto-sale-viajar-en-colectivo-y-subte-nid01012027/",
+   "src": "La Nación",
+   "l": "es",
+   "d": "2027-01-01T15:25:15Z"
+  },
+  {
+   "t": "2026 in review: The stories that defined Argentina",
+   "u": "https://buenosairesherald.com/politics/2026-in-review-the-stories-that-defined-argentina",
+   "src": "Buenos Aires Herald",
+   "l": "en",
+   "d": "2027-01-01T13:36:20Z"
+  },
   {
    "t": "Vuelve el calor al AMBA durante el primer día del año y hay varias provincias bajo alerta por tormentas",
    "u": "https://www.infobae.com/sociedad/2027/01/01/vuelve-el-calor-al-amba-durante-el-primer-dia-del-ano-y-hay-varias-provincias-bajo-alerta-por-tormentas/",
@@ -58,25 +79,11 @@
    "d": "2026-12-31T20:58:02Z"
   },
   {
-   "t": "Alerta por la crecida del Río de la Plata en Año Nuevo: los efectos de El Niño empiezan a bajar al AMBA",
-   "u": "https://www.lanacion.com.ar/sociedad/alerta-por-la-crecida-del-rio-de-la-plata-en-ano-nuevo-los-efectos-de-el-nino-empiezan-a-bajar-al-nid31122026/",
-   "src": "La Nación",
-   "l": "es",
-   "d": "2026-12-31T19:04:09Z"
-  },
-  {
    "t": "2026: The year that was",
    "u": "https://www.batimes.com.ar/news/argentina/2026-the-year-that-was.phtml",
    "src": "Buenos Aires Times",
    "l": "en",
    "d": "2026-12-31T15:00:00Z"
-  },
-  {
-   "t": "Por el trágico vuelco: salidas de Buquebus demoradas, quejas y turistas que decidieron irse por ruta para llegar a destino",
-   "u": "https://www.lanacion.com.ar/sociedad/por-el-tragico-vuelco-salidas-de-buquebus-demoradas-quejas-y-turistas-que-deciden-irse-por-ruta-para-nid30122026/",
-   "src": "La Nación",
-   "l": "es",
-   "d": "2026-12-31T13:36:49Z"
   },
   {
    "t": "Argentine tennis in 2026: A year of widening horizons",
@@ -177,13 +184,6 @@
    "d": "2026-12-30T15:55:15Z"
   },
   {
-   "t": "Milei shows ‘fervent support’ for Trump’s strike on Cuba at Mar-a-Lago dinner",
-   "u": "https://buenosairesherald.com/politics/milei-shows-fervent-support-for-trumps-strike-on-cuba-at-mar-a-lago-dinner",
-   "src": "Buenos Aires Herald",
-   "l": "en",
-   "d": "2026-12-30T14:18:54Z"
-  },
-  {
    "t": "Milei offers ‘most fervent support’ for Trump’s actions in Cuba",
    "u": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml",
    "src": "Buenos Aires Times",
@@ -196,20 +196,6 @@
    "src": "Buenos Aires Times",
    "l": "en",
    "d": "2026-12-30T03:10:00Z"
-  },
-  {
-   "t": "Argentina hikes price tag for golden passports to US$500,000",
-   "u": "https://www.batimes.com.ar/news/argentina/argentina-hikes-price-tag-for-golden-passports-to-us500000.phtml",
-   "src": "Buenos Aires Times",
-   "l": "en",
-   "d": "2026-12-29T17:54:08Z"
-  },
-  {
-   "t": "Vice-President Villarruel casts doubt on Milei’s re-election chances in interview",
-   "u": "https://www.batimes.com.ar/news/argentina/vice-president-villarruel-casts-doubt-on-mileis-re-election-chances-in-interview.phtml",
-   "src": "Buenos Aires Times",
-   "l": "en",
-   "d": "2026-12-29T11:29:19Z"
   }
  ]
 }
