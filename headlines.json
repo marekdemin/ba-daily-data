@@ -1,6 +1,13 @@
 {
- "at": "2027-01-02T01:59:54Z",
+ "at": "2027-01-02T10:29:28Z",
  "items": [
+  {
+   "t": "Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provincias afectadas",
+   "u": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-vientos-para-este-sabado-2-de-enero-las-provincias-nid02012027/",
+   "src": "La Nación",
+   "l": "es",
+   "d": "2027-01-02T05:21:19Z"
+  },
   {
    "t": "Aumenta el saldo negativo de la tarjeta SUBE: desde cuándo rige y cuál es el nuevo monto",
    "u": "https://www.lanacion.com.ar/sociedad/aumenta-el-saldo-negativo-de-la-tarjeta-sube-desde-cuando-rige-y-cual-es-el-nuevo-monto-nid01012027/",
@@ -70,13 +77,6 @@
    "src": "La Nación",
    "l": "es",
    "d": "2026-12-31T21:02:00Z"
-  },
-  {
-   "t": "“¿A dónde van?“ Turistas de todo el mundo palpitan las exclusivas fiestas de Año Nuevo en Punta del Este: más locaciones",
-   "u": "https://www.lanacion.com.ar/sociedad/a-donde-van-turistas-de-todo-el-mundo-palpitan-las-exclusivas-fiestas-de-ano-nuevo-en-punta-del-este-nid31122026/",
-   "src": "La Nación",
-   "l": "es",
-   "d": "2026-12-31T20:58:02Z"
   },
   {
    "t": "2026: The year that was",
@@ -182,20 +182,6 @@
    "src": "Buenos Aires Herald",
    "l": "en",
    "d": "2026-12-30T15:55:15Z"
-  },
-  {
-   "t": "Milei offers ‘most fervent support’ for Trump’s actions in Cuba",
-   "u": "https://www.batimes.com.ar/news/argentina/milei-offers-most-fervent-support-for-trumps-actions-in-cuba.phtml",
-   "src": "Buenos Aires Times",
-   "l": "en",
-   "d": "2026-12-30T03:37:31Z"
-  },
-  {
-   "t": "Milei’s legislative yearbook – key laws passed by Argentina's Congress in 2026",
-   "u": "https://www.batimes.com.ar/news/argentina/mileis-legislative-yearbook-key-laws-passed-by-argentinas-congress-in-2026.phtml",
-   "src": "Buenos Aires Times",
-   "l": "en",
-   "d": "2026-12-30T03:10:00Z"
   }
  ]
 }
